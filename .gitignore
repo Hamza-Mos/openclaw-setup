@@ -1,0 +1,9 @@
+# Secrets & credentials
+.env
+client_secret*.json
+
+# Claude Code project config
+.claude/
+
+# macOS
+.DS_Store
